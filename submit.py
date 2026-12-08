@@ -3,10 +3,11 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 import streamlit as st
-from st_supabase_connection import SupabaseConnection
 
-conn = st.connection("supabase", type=SupabaseConnection)
-client = conn.client
+from get_client import get_client
+
+
+client = get_client()
 
 def submit(file, snum, sname):
     if not file: st.warning("파일을 선택하세요!"); return

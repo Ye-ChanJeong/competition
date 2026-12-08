@@ -5,12 +5,14 @@ import pandas as pd
 import streamlit as st
 from PIL import Image
 from st_aggrid import AgGrid, GridOptionsBuilder, JsCode
-from st_supabase_connection import SupabaseConnection
 from streamlit_javascript import st_javascript
 from streamlit_option_menu import option_menu
 
 from review import review
 from submit import submit
+from get_client import get_client
+
+client = get_client()
 
 LOGO = Image.open("public/CERL_logo.png")
 LOGO_BASE64 = base64.b64encode(open("public/CERL_logo.png", "rb").read()).decode()
@@ -207,9 +209,6 @@ def review_confirm_dialog():
             st.session_state.review_confirmed = False
             st.rerun()
 
-
-conn = st.connection("supabase", type=SupabaseConnection)
-client = conn.client
 
 with st.sidebar:
     selected = option_menu(

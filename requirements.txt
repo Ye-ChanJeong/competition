@@ -5,9 +5,10 @@ h5netcdf
 h5py
 netcdf4
 pandas
-st-supabase-connection
 numpy
 streamlit-aggrid
 streamlit-javascript
 pillow
 altair
+python-dotenv
+supabase

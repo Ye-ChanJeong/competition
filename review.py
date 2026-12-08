@@ -8,16 +8,17 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 import xarray as xr
-from st_supabase_connection import SupabaseConnection
+
+from get_client import get_client
+
+
+client = get_client()
 
 ADMIN_PASSWORD = st.secrets["ADMIN_PASSWORD"]
 
 TARGET_VAR = "Vcmax25"
 REQUIRED_DIMS = ("time", "lat", "lon")
 
-
-conn = st.connection("supabase", type=SupabaseConnection)
-client = conn.client
 
 def review(password):
     if not verify(password):
