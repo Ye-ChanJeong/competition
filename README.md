@@ -41,7 +41,7 @@
 - **Data & Scientific Processing**: `xarray`, `netCDF4`, `h5netcdf`, `h5py`, `pandas`, `numpy`
 - **Visualization**: `Altair`, `streamlit-aggrid`
 - **Backend & Storage**: [Supabase](https://supabase.com/) (PostgreSQL Database, Storage, RPC Functions)
-- **Deployment & Config**: `st-supabase-connection`, Python 3.10+
+- **Deployment & Config**: `supabase`, Python 3.10+
 
 ---
 
